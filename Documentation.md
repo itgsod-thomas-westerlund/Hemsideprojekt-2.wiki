@@ -1,0 +1,1 @@
+School website for animal care. average age 18-24, mostly females, few males. Bright colors "Green/Pink". Many pictures. School name "Stockholms högklass djurvårds skola". Smooth layout, round objects soft font on text. Visitors: Students at the school only, log in required.
